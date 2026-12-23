@@ -1,0 +1,19 @@
+#loader{position:fixed;inset:0;z-index:30;background:var(--bg);display:grid;place-content:center;justify-items:center;gap:16px;transition:clip-path .8s;clip-path:inset(0)}
+#loader img{width:110px;background:#fff;border-radius:50%;animation:pulse 1s infinite alternate}#loader.done{clip-path:inset(0 0 100% 0);pointer-events:none}
+@keyframes pulse{to{box-shadow:0 0 60px var(--cyan)}}
+.r{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s,border-color .3s}.r.in{opacity:1;transform:none}
+figure.r img{scale:1.15;transition:scale 1.2s,transform .7s}figure.r.in img{scale:1}
+h1 span{animation:up 1s 1.2s both}h1 span+span{animation-delay:1.45s}@keyframes up{from{opacity:0;transform:translateY(60px)}}
+.marquee div{animation:slide 45s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+.card:hover{border-color:var(--cyan);box-shadow:0 0 30px #1677ff55}.card:hover img{transform:scale(1.08)}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+.svc:hover{border:1px solid transparent;background:linear-gradient(#08183d,#08183d) padding-box,conic-gradient(from var(--a),var(--blue),var(--cyan),var(--blue)) border-box;animation:spin 3s linear infinite}@keyframes spin{to{--a:360deg}}
+#cursor{position:fixed;left:-14px;top:-14px;width:28px;height:28px;border:1px solid var(--cyan);border-radius:50%;pointer-events:none;z-index:40;display:none}
+@media(pointer:fine){#cursor{display:block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.r{opacity:1;transform:none}#cursor{display:none}.marquee div{flex-wrap:wrap;width:auto}}
+#progress{position:fixed;left:0;top:0;height:3px;width:100%;z-index:20;background:linear-gradient(90deg,var(--blue),var(--cyan));box-shadow:0 0 14px var(--cyan);transform:scaleX(0);transform-origin:left}
+@keyframes sheen{to{background-position:100% 0}}
+figure.r img{clip-path:inset(0 100% 0 0);transition:clip-path 1.2s cubic-bezier(.7,0,.2,1),scale 1.6s,transform .7s}figure.r.in img{clip-path:inset(0)}
+h1 span{clip-path:inset(0 0 -10% 0)}
+.pin .track{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}.pin .rail{overflow:visible;width:max-content;scroll-snap-type:none}.pin .rail .card{opacity:.35;transform:none;min-height:240px}.pin .rail .card.lit{opacity:1;border-color:var(--cyan);box-shadow:0 0 40px #1677ff66}
+@media(prefers-reduced-motion:reduce){h2:after,.w>span{transform:none}figure.r img{clip-path:none}}

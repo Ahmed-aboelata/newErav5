@@ -1,0 +1,4 @@
+@media(max-width:1000px){.split{grid-template-columns:1fr}#projects .grid{grid-template-columns:1fr 1fr}#projects .proj{grid-column:auto}
+#menu{display:block}header>nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#04102bf7;padding:24px}header>nav.open{display:flex}}
+@media(max-width:640px){section{padding-block:60px}#projects .grid{grid-template-columns:1fr}}
+@media(max-width:640px){.ledger .row{grid-template-columns:1fr}.ledger ul{grid-template-columns:1fr 1fr}.layers .card.r{position:static;min-height:0;margin-bottom:14px;padding:26px}}
